@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "label": "Pub.dev (30d)",
-  "message": "185",
+  "message": "181",
   "color": "01579B",
-  "total": 185,
+  "total": 181,
   "packages": 3,
   "details": {
-    "hydraline": 75,
-    "hydraline_server": 63,
-    "hydraline_flutter": 47
+    "hydraline": 73,
+    "hydraline_server": 62,
+    "hydraline_flutter": 46
   }
 }
