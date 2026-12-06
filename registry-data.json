@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-05T03:03:37+00:00",
+  "generated_at": "2026-12-06T03:04:23+00:00",
   "ok": true,
   "errors": [],
   "stale": [],
@@ -403,7 +403,7 @@
       "language": "",
       "stars": 14,
       "url": "https://github.com/MADEVAL/free-proxy-list",
-      "pushed_at": "2026-12-04T04:02:12Z"
+      "pushed_at": "2026-12-05T11:40:07Z"
     },
     {
       "key": "github:MADEVAL/GSC-Enhancements",
@@ -473,7 +473,7 @@
       "title": "globus-studio/php-obfuscator",
       "description": "A token-based PHP source code obfuscator with full support for PHP 8.3 through 8.5.",
       "version": "v1.0.3",
-      "downloads": 1882,
+      "downloads": 1899,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/php-obfuscator"
     },
@@ -483,19 +483,9 @@
       "title": "globus-studio/phpqrcode",
       "description": "Zero-dependency QR Code generator for PHP 7.4-9.0. Dead simple API, full spec compliance, 100% test coverage.",
       "version": "v1.0.0",
-      "downloads": 1833,
+      "downloads": 1846,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/phpqrcode"
-    },
-    {
-      "registry": "Packagist",
-      "key": "packagist:globus-studio/sypexgeo",
-      "title": "globus-studio/sypexgeo",
-      "description": "Maintained PHP 8 reader for the SypexGeo binary IP-to-geo database (Country, City, City Max).",
-      "version": "v1.1.1",
-      "downloads": 1551,
-      "metric": "downloads",
-      "url": "https://packagist.org/packages/globus-studio/sypexgeo"
     },
     {
       "registry": "Packagist",
@@ -503,9 +493,19 @@
       "title": "globus-studio/fatfree-core",
       "description": "A powerful yet easy-to-use PHP micro-framework designed to help you build dynamic and robust Web applications - fast!",
       "version": "3.9.2.3",
-      "downloads": 1541,
+      "downloads": 1562,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/fatfree-core"
+    },
+    {
+      "registry": "Packagist",
+      "key": "packagist:globus-studio/sypexgeo",
+      "title": "globus-studio/sypexgeo",
+      "description": "Maintained PHP 8 reader for the SypexGeo binary IP-to-geo database (Country, City, City Max).",
+      "version": "v1.1.1",
+      "downloads": 1562,
+      "metric": "downloads",
+      "url": "https://packagist.org/packages/globus-studio/sypexgeo"
     },
     {
       "registry": "Packagist",
@@ -513,7 +513,7 @@
       "title": "globus-studio/cortex-atomic",
       "description": "A multi-engine ORM / ODM for the PHP Fat-Free Framework and Atomic Framework",
       "version": "v2.0.2",
-      "downloads": 1510,
+      "downloads": 1527,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/cortex-atomic"
     },
@@ -523,7 +523,7 @@
       "title": "globus-studio/atomic-framework",
       "description": "Atomic Framework – power in minimalism",
       "version": "v0.2.0",
-      "downloads": 1412,
+      "downloads": 1431,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atomic-framework"
     },
@@ -533,7 +533,7 @@
       "title": "globus-studio/readsight",
       "description": "Multilingual readability library for PHP — 86 languages, 17 formulas, TeX-based syllable counting via Frank M. Liang algorithm. Zero dependencies.",
       "version": "v1.0.7",
-      "downloads": 1211,
+      "downloads": 1226,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/readsight"
     },
@@ -543,7 +543,7 @@
       "title": "globus-studio/async",
       "description": "Promise-style asynchronous programming for PHP, built on Revolt fibers and the event loop.",
       "version": "v2.0.0",
-      "downloads": 1197,
+      "downloads": 1207,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/async"
     },
@@ -553,19 +553,9 @@
       "title": "globus-studio/atom",
       "description": "Atom - PHP 8.5 micro-framework. Single PCRE router, template engine, DI, validation, sessions, CLI.",
       "version": "v0.0.5",
-      "downloads": 1133,
+      "downloads": 1143,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atom"
-    },
-    {
-      "registry": "Packagist",
-      "key": "packagist:ferry-ai/php-inference",
-      "title": "ferry-ai/php-inference",
-      "description": "FerryAI — unified inference API for PHP applications",
-      "version": "v0.1.1",
-      "downloads": 1049,
-      "metric": "downloads",
-      "url": "https://packagist.org/packages/ferry-ai/php-inference"
     },
     {
       "registry": "Packagist",
@@ -573,9 +563,19 @@
       "title": "globus-studio/fingerprint",
       "description": "Server-side PHP fingerprinting library for security, risk scoring, and privacy-aware client identification.",
       "version": "0.1",
-      "downloads": 1046,
+      "downloads": 1056,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/fingerprint"
+    },
+    {
+      "registry": "Packagist",
+      "key": "packagist:ferry-ai/php-inference",
+      "title": "ferry-ai/php-inference",
+      "description": "FerryAI — unified inference API for PHP applications",
+      "version": "v0.1.1",
+      "downloads": 1055,
+      "metric": "downloads",
+      "url": "https://packagist.org/packages/ferry-ai/php-inference"
     },
     {
       "registry": "Packagist",
@@ -583,7 +583,7 @@
       "title": "globus-studio/atomic-framework-application",
       "description": "Atomic Framework Application",
       "version": "v0.2.0",
-      "downloads": 1030,
+      "downloads": 1040,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atomic-framework-application"
     },
@@ -593,7 +593,7 @@
       "title": "readsight",
       "description": "Multilingual readability library — 86 languages, 17 formulas, TeX-based syllable counting via the Frank M. Liang algorithm.",
       "version": "1.0.2",
-      "downloads": 16974,
+      "downloads": 16995,
       "metric": "downloads",
       "url": "https://crates.io/crates/readsight"
     },
@@ -623,7 +623,7 @@
       "title": "GLOBUS Debug Control",
       "description": "Filter PHP debug noise, toggle WP_DEBUG, read logs, and inspect cron, transients, HTTP calls, and constants from one dashboard.",
       "version": "2.6.0",
-      "downloads": 50,
+      "downloads": 60,
       "metric": "installs",
       "url": "https://wordpress.org/plugins/globus-debug-control/"
     },
@@ -683,7 +683,7 @@
       "title": "readsight",
       "description": "Multilingual readability library for Python — 86 languages, 17 formulas, TeX-based syllable counting via Frank M. Liang algorithm.",
       "version": "1.0.5",
-      "downloads": 62,
+      "downloads": 60,
       "metric": "downloads/mo",
       "url": "https://pypi.org/project/readsight/"
     },
@@ -693,7 +693,7 @@
       "title": "hydraline",
       "description": "Pure-Dart core of Hydraline: real semantic HTML for Flutter Web. DocumentNode, SafeUrl, SEO, JSON-LD, sitemap, robots, audit CLI. + hydraline_server, hydraline_flutter.",
       "version": "0.0.15",
-      "downloads": 77,
+      "downloads": 75,
       "metric": "downloads/30d",
       "url": "https://pub.dev/packages/hydraline"
     },
@@ -713,7 +713,7 @@
       "title": "hydraline_flutter",
       "description": "Flutter widgets + web runtime for Hydraline. Seo.* widgets, Island zones, IslandHost engine, SSG runner, L2 dispatcher + Service Worker. Re-exports hydraline core.",
       "version": "0.0.13",
-      "downloads": 49,
+      "downloads": 48,
       "metric": "downloads/30d",
       "url": "https://pub.dev/packages/hydraline_flutter"
     }
@@ -721,17 +721,17 @@
   "totals": {
     "Packagist": {
       "count": 12,
-      "downloads": 16395,
+      "downloads": 16554,
       "metric": "downloads"
     },
     "crates.io": {
       "count": 2,
-      "downloads": 17001,
+      "downloads": 17022,
       "metric": "downloads"
     },
     "WordPress.org": {
       "count": 2,
-      "downloads": 4050,
+      "downloads": 4060,
       "metric": "installs"
     },
     "NPM": {
@@ -741,12 +741,12 @@
     },
     "PyPI": {
       "count": 1,
-      "downloads": 62,
+      "downloads": 60,
       "metric": "downloads/mo"
     },
     "pub.dev": {
       "count": 3,
-      "downloads": 190,
+      "downloads": 187,
       "metric": "downloads/30d"
     },
     "GitHub": {
