@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T03:04:48+00:00",
+  "generated_at": "2026-12-11T03:04:58+00:00",
   "ok": true,
   "errors": [],
   "stale": [],
@@ -386,6 +386,16 @@
       "pushed_at": "2026-11-07T23:57:42Z"
     },
     {
+      "key": "github:MADEVAL/cold-email-coach",
+      "title": "cold-email-coach",
+      "full_name": "MADEVAL/cold-email-coach",
+      "description": "Write cold emails people actually answer. A skill for AI agents that drafts, reviews, and rewrites outreach the way Josh Braun and Will Allred teach it: short, human, one question, no pitch.",
+      "language": "Python",
+      "stars": 15,
+      "url": "https://github.com/MADEVAL/cold-email-coach",
+      "pushed_at": "2026-11-07T15:33:25Z"
+    },
+    {
       "key": "github:MADEVAL/free-proxy-list",
       "title": "free-proxy-list",
       "full_name": "MADEVAL/free-proxy-list",
@@ -393,17 +403,7 @@
       "language": "",
       "stars": 15,
       "url": "https://github.com/MADEVAL/free-proxy-list",
-      "pushed_at": "2026-12-09T16:12:41Z"
-    },
-    {
-      "key": "github:MADEVAL/cold-email-coach",
-      "title": "cold-email-coach",
-      "full_name": "MADEVAL/cold-email-coach",
-      "description": "Write cold emails people actually answer. A skill for AI agents that drafts, reviews, and rewrites outreach the way Josh Braun and Will Allred teach it: short, human, one question, no pitch.",
-      "language": "Python",
-      "stars": 14,
-      "url": "https://github.com/MADEVAL/cold-email-coach",
-      "pushed_at": "2026-11-07T15:33:25Z"
+      "pushed_at": "2026-12-10T17:53:32Z"
     },
     {
       "key": "github:MADEVAL/GSC-Enhancements",
@@ -473,7 +473,7 @@
       "title": "globus-studio/php-obfuscator",
       "description": "A token-based PHP source code obfuscator with full support for PHP 8.3 through 8.5.",
       "version": "v1.0.3",
-      "downloads": 1943,
+      "downloads": 1963,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/php-obfuscator"
     },
@@ -483,7 +483,7 @@
       "title": "globus-studio/phpqrcode",
       "description": "Zero-dependency QR Code generator for PHP 7.4-9.0. Dead simple API, full spec compliance, 100% test coverage.",
       "version": "v1.0.0",
-      "downloads": 1900,
+      "downloads": 1919,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/phpqrcode"
     },
@@ -493,7 +493,7 @@
       "title": "globus-studio/sypexgeo",
       "description": "Maintained PHP 8 reader for the SypexGeo binary IP-to-geo database (Country, City, City Max).",
       "version": "v1.1.1",
-      "downloads": 1627,
+      "downloads": 1640,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/sypexgeo"
     },
@@ -503,7 +503,7 @@
       "title": "globus-studio/fatfree-core",
       "description": "A powerful yet easy-to-use PHP micro-framework designed to help you build dynamic and robust Web applications - fast!",
       "version": "3.9.2.3",
-      "downloads": 1605,
+      "downloads": 1616,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/fatfree-core"
     },
@@ -513,7 +513,7 @@
       "title": "globus-studio/cortex-atomic",
       "description": "A multi-engine ORM / ODM for the PHP Fat-Free Framework and Atomic Framework",
       "version": "v2.0.2",
-      "downloads": 1570,
+      "downloads": 1581,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/cortex-atomic"
     },
@@ -523,7 +523,7 @@
       "title": "globus-studio/atomic-framework",
       "description": "Atomic Framework – power in minimalism",
       "version": "v0.2.0",
-      "downloads": 1467,
+      "downloads": 1477,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atomic-framework"
     },
@@ -533,7 +533,7 @@
       "title": "globus-studio/readsight",
       "description": "Multilingual readability library for PHP — 86 languages, 17 formulas, TeX-based syllable counting via Frank M. Liang algorithm. Zero dependencies.",
       "version": "v1.0.7",
-      "downloads": 1285,
+      "downloads": 1299,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/readsight"
     },
@@ -543,7 +543,7 @@
       "title": "globus-studio/async",
       "description": "Promise-style asynchronous programming for PHP, built on Revolt fibers and the event loop.",
       "version": "v2.0.0",
-      "downloads": 1247,
+      "downloads": 1253,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/async"
     },
@@ -553,7 +553,7 @@
       "title": "globus-studio/atom",
       "description": "Atom - PHP 8.5 micro-framework. Single PCRE router, template engine, DI, validation, sessions, CLI.",
       "version": "v0.0.5",
-      "downloads": 1183,
+      "downloads": 1193,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atom"
     },
@@ -563,7 +563,7 @@
       "title": "globus-studio/fingerprint",
       "description": "Server-side PHP fingerprinting library for security, risk scoring, and privacy-aware client identification.",
       "version": "0.1",
-      "downloads": 1096,
+      "downloads": 1106,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/fingerprint"
     },
@@ -573,7 +573,7 @@
       "title": "ferry-ai/php-inference",
       "description": "FerryAI — unified inference API for PHP applications",
       "version": "v0.1.1",
-      "downloads": 1095,
+      "downloads": 1105,
       "metric": "downloads",
       "url": "https://packagist.org/packages/ferry-ai/php-inference"
     },
@@ -583,7 +583,7 @@
       "title": "globus-studio/atomic-framework-application",
       "description": "Atomic Framework Application",
       "version": "v0.2.0",
-      "downloads": 1068,
+      "downloads": 1071,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atomic-framework-application"
     },
@@ -593,7 +593,7 @@
       "title": "readsight",
       "description": "Multilingual readability library — 86 languages, 17 formulas, TeX-based syllable counting via the Frank M. Liang algorithm.",
       "version": "1.0.2",
-      "downloads": 17335,
+      "downloads": 17652,
       "metric": "downloads",
       "url": "https://crates.io/crates/readsight"
     },
@@ -612,7 +612,7 @@
       "key": "wp:botblocker-security",
       "title": "BotBlocker Security – Complete security platform",
       "description": "Complete security for every day: block bots, brute-force, viruses, spam, fake crawlers. Firewall, 2FA, no-malware, proactive defense.",
-      "version": "1.7.14",
+      "version": "1.7.15",
       "downloads": 4000,
       "metric": "installs",
       "url": "https://wordpress.org/plugins/botblocker-security/"
@@ -693,7 +693,7 @@
       "title": "readsight",
       "description": "Multilingual readability library for Python — 86 languages, 17 formulas, TeX-based syllable counting via Frank M. Liang algorithm.",
       "version": "1.0.5",
-      "downloads": 62,
+      "downloads": 61,
       "metric": "downloads/mo",
       "url": "https://pypi.org/project/readsight/"
     },
@@ -703,7 +703,7 @@
       "title": "hydraline",
       "description": "Pure-Dart core of Hydraline: real semantic HTML for Flutter Web. DocumentNode, SafeUrl, SEO, JSON-LD, sitemap, robots, audit CLI. + hydraline_server, hydraline_flutter.",
       "version": "0.0.15",
-      "downloads": 498,
+      "downloads": 588,
       "metric": "downloads/30d",
       "url": "https://pub.dev/packages/hydraline"
     },
@@ -713,7 +713,7 @@
       "title": "hydraline_server",
       "description": "SSR server for Hydraline: streaming, caching, HTMX helpers. Shelf/Dart Frog middleware, bot-aware transport, ETag/304, anti-cloaking bodies. Pairs with hydraline.",
       "version": "0.0.13",
-      "downloads": 482,
+      "downloads": 570,
       "metric": "downloads/30d",
       "url": "https://pub.dev/packages/hydraline_server"
     },
@@ -723,7 +723,7 @@
       "title": "hydraline_flutter",
       "description": "Flutter widgets + web runtime for Hydraline. Seo.* widgets, Island zones, IslandHost engine, SSG runner, L2 dispatcher + Service Worker. Re-exports hydraline core.",
       "version": "0.0.13",
-      "downloads": 467,
+      "downloads": 556,
       "metric": "downloads/30d",
       "url": "https://pub.dev/packages/hydraline_flutter"
     }
@@ -731,12 +731,12 @@
   "totals": {
     "Packagist": {
       "count": 12,
-      "downloads": 17086,
+      "downloads": 17223,
       "metric": "downloads"
     },
     "crates.io": {
       "count": 2,
-      "downloads": 17362,
+      "downloads": 17679,
       "metric": "downloads"
     },
     "WordPress.org": {
@@ -751,17 +751,17 @@
     },
     "PyPI": {
       "count": 1,
-      "downloads": 62,
+      "downloads": 61,
       "metric": "downloads/mo"
     },
     "pub.dev": {
       "count": 3,
-      "downloads": 1447,
+      "downloads": 1714,
       "metric": "downloads/30d"
     },
     "GitHub": {
       "count": 46,
-      "stars": 1502
+      "stars": 1503
     }
   }
 }
