@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T03:04:58+00:00",
+  "generated_at": "2026-12-12T03:04:37+00:00",
   "ok": true,
   "errors": [],
   "stale": [],
@@ -353,7 +353,7 @@
       "language": "PHP",
       "stars": 22,
       "url": "https://github.com/MADEVAL/globus-debug-control",
-      "pushed_at": "2026-12-09T07:54:20Z"
+      "pushed_at": "2026-12-11T22:08:55Z"
     },
     {
       "key": "github:MADEVAL/Atomic-Framework-Skills",
@@ -403,7 +403,7 @@
       "language": "",
       "stars": 15,
       "url": "https://github.com/MADEVAL/free-proxy-list",
-      "pushed_at": "2026-12-10T17:53:32Z"
+      "pushed_at": "2026-12-11T19:12:42Z"
     },
     {
       "key": "github:MADEVAL/GSC-Enhancements",
@@ -423,7 +423,7 @@
       "language": "Python",
       "stars": 1,
       "url": "https://github.com/MADEVAL/Wordpress-Plugin-Requirements",
-      "pushed_at": "2026-12-03T23:22:04Z"
+      "pushed_at": "2026-12-11T17:09:18Z"
     },
     {
       "key": "github:GLOBUS-studio/AtomicReactive",
@@ -473,7 +473,7 @@
       "title": "globus-studio/php-obfuscator",
       "description": "A token-based PHP source code obfuscator with full support for PHP 8.3 through 8.5.",
       "version": "v1.0.3",
-      "downloads": 1963,
+      "downloads": 1972,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/php-obfuscator"
     },
@@ -483,7 +483,7 @@
       "title": "globus-studio/phpqrcode",
       "description": "Zero-dependency QR Code generator for PHP 7.4-9.0. Dead simple API, full spec compliance, 100% test coverage.",
       "version": "v1.0.0",
-      "downloads": 1919,
+      "downloads": 1926,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/phpqrcode"
     },
@@ -493,7 +493,7 @@
       "title": "globus-studio/sypexgeo",
       "description": "Maintained PHP 8 reader for the SypexGeo binary IP-to-geo database (Country, City, City Max).",
       "version": "v1.1.1",
-      "downloads": 1640,
+      "downloads": 1654,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/sypexgeo"
     },
@@ -503,7 +503,7 @@
       "title": "globus-studio/fatfree-core",
       "description": "A powerful yet easy-to-use PHP micro-framework designed to help you build dynamic and robust Web applications - fast!",
       "version": "3.9.2.3",
-      "downloads": 1616,
+      "downloads": 1626,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/fatfree-core"
     },
@@ -513,7 +513,7 @@
       "title": "globus-studio/cortex-atomic",
       "description": "A multi-engine ORM / ODM for the PHP Fat-Free Framework and Atomic Framework",
       "version": "v2.0.2",
-      "downloads": 1581,
+      "downloads": 1591,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/cortex-atomic"
     },
@@ -523,7 +523,7 @@
       "title": "globus-studio/atomic-framework",
       "description": "Atomic Framework – power in minimalism",
       "version": "v0.2.0",
-      "downloads": 1477,
+      "downloads": 1487,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atomic-framework"
     },
@@ -533,7 +533,7 @@
       "title": "globus-studio/readsight",
       "description": "Multilingual readability library for PHP — 86 languages, 17 formulas, TeX-based syllable counting via Frank M. Liang algorithm. Zero dependencies.",
       "version": "v1.0.7",
-      "downloads": 1299,
+      "downloads": 1314,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/readsight"
     },
@@ -543,7 +543,7 @@
       "title": "globus-studio/async",
       "description": "Promise-style asynchronous programming for PHP, built on Revolt fibers and the event loop.",
       "version": "v2.0.0",
-      "downloads": 1253,
+      "downloads": 1262,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/async"
     },
@@ -553,7 +553,7 @@
       "title": "globus-studio/atom",
       "description": "Atom - PHP 8.5 micro-framework. Single PCRE router, template engine, DI, validation, sessions, CLI.",
       "version": "v0.0.5",
-      "downloads": 1193,
+      "downloads": 1203,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atom"
     },
@@ -563,7 +563,7 @@
       "title": "globus-studio/fingerprint",
       "description": "Server-side PHP fingerprinting library for security, risk scoring, and privacy-aware client identification.",
       "version": "0.1",
-      "downloads": 1106,
+      "downloads": 1116,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/fingerprint"
     },
@@ -573,7 +573,7 @@
       "title": "ferry-ai/php-inference",
       "description": "FerryAI — unified inference API for PHP applications",
       "version": "v0.1.1",
-      "downloads": 1105,
+      "downloads": 1112,
       "metric": "downloads",
       "url": "https://packagist.org/packages/ferry-ai/php-inference"
     },
@@ -583,7 +583,7 @@
       "title": "globus-studio/atomic-framework-application",
       "description": "Atomic Framework Application",
       "version": "v0.2.0",
-      "downloads": 1071,
+      "downloads": 1081,
       "metric": "downloads",
       "url": "https://packagist.org/packages/globus-studio/atomic-framework-application"
     },
@@ -593,7 +593,7 @@
       "title": "readsight",
       "description": "Multilingual readability library — 86 languages, 17 formulas, TeX-based syllable counting via the Frank M. Liang algorithm.",
       "version": "1.0.2",
-      "downloads": 17652,
+      "downloads": 17742,
       "metric": "downloads",
       "url": "https://crates.io/crates/readsight"
     },
@@ -622,7 +622,7 @@
       "key": "wp:globus-debug-control",
       "title": "GLOBUS Debug Control",
       "description": "Filter PHP debug noise, toggle WP_DEBUG, read logs, and inspect cron, transients, HTTP calls, and constants from one dashboard.",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "downloads": 60,
       "metric": "installs",
       "url": "https://wordpress.org/plugins/globus-debug-control/"
@@ -693,7 +693,7 @@
       "title": "readsight",
       "description": "Multilingual readability library for Python — 86 languages, 17 formulas, TeX-based syllable counting via Frank M. Liang algorithm.",
       "version": "1.0.5",
-      "downloads": 61,
+      "downloads": 60,
       "metric": "downloads/mo",
       "url": "https://pypi.org/project/readsight/"
     },
@@ -731,12 +731,12 @@
   "totals": {
     "Packagist": {
       "count": 12,
-      "downloads": 17223,
+      "downloads": 17344,
       "metric": "downloads"
     },
     "crates.io": {
       "count": 2,
-      "downloads": 17679,
+      "downloads": 17769,
       "metric": "downloads"
     },
     "WordPress.org": {
@@ -751,7 +751,7 @@
     },
     "PyPI": {
       "count": 1,
-      "downloads": 61,
+      "downloads": 60,
       "metric": "downloads/mo"
     },
     "pub.dev": {
