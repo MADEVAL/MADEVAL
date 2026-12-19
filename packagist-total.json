@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "label": "Packagist",
-  "message": "18262",
+  "message": "18355",
   "color": "orange",
-  "total": 18262,
+  "total": 18355,
   "packages": 12,
   "details": {
     "ferry-ai/php-inference": 1183,
-    "globus-studio/async": 1328,
-    "globus-studio/atom": 1268,
-    "globus-studio/atomic-framework": 1560,
-    "globus-studio/atomic-framework-application": 1134,
-    "globus-studio/cortex-atomic": 1662,
-    "globus-studio/fatfree-core": 1697,
+    "globus-studio/async": 1337,
+    "globus-studio/atom": 1278,
+    "globus-studio/atomic-framework": 1570,
+    "globus-studio/atomic-framework-application": 1138,
+    "globus-studio/cortex-atomic": 1674,
+    "globus-studio/fatfree-core": 1709,
     "globus-studio/fingerprint": 1165,
-    "globus-studio/php-obfuscator": 2081,
-    "globus-studio/phpqrcode": 2032,
-    "globus-studio/readsight": 1367,
-    "globus-studio/sypexgeo": 1785
+    "globus-studio/php-obfuscator": 2082,
+    "globus-studio/phpqrcode": 2033,
+    "globus-studio/readsight": 1374,
+    "globus-studio/sypexgeo": 1812
   }
 }
