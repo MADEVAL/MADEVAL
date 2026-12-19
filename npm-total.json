@@ -1,15 +1,15 @@
 {
     "schemaVersion": 1,
     "label": "npm",
-    "message": "4019",
+    "message": "4042",
     "color": "CB3837",
-    "total": 4019,
+    "total": 4042,
     "packages": 5,
     "details": {
-        "@globus.studio/oat-table": 1283,
-        "@globus.studio/oat-upload": 1166,
-        "@globus.studio/readsight": 511,
-        "@globus.studio/fingerprintjs": 613,
-        "@globus.studio/gstime": 446
+        "@globus.studio/oat-table": 1292,
+        "@globus.studio/oat-upload": 1172,
+        "@globus.studio/readsight": 512,
+        "@globus.studio/fingerprintjs": 617,
+        "@globus.studio/gstime": 449
     }
 }
