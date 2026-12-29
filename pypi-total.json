@@ -1,11 +1,11 @@
 {
     "schemaVersion": 1,
     "label": "PyPI",
-    "message": "2632",
+    "message": "2609",
     "color": "3775A9",
-    "total": 2632,
+    "total": 2609,
     "packages": 1,
     "details": {
-        "readsight": 2632
+        "readsight": 2609
     }
 }
